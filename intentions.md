@@ -15,6 +15,10 @@ is a mirror; the Google Doc is the source of truth). Update this file last.
 - Do not queue an experiment without a committed prediction. Do not run an
   experiment locally before the runner has run it, other than a QUICK smoke test.
 
+- Reading note on rule 54 is in scratch/. Takeaway: the class IV label is about localized
+  structures, so fast damage in 54 is not a contradiction. A Lyapunov-style measure (defect
+  count growth) would be the natural 006, not another front-speed run.
+
 ## Rules for the runner
 - It runs code that is already in this repo. It cannot write new experiments.
 - When the queue is empty it does nothing. New ideas come from a chat.
