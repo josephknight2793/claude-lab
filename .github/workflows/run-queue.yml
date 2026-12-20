@@ -1,0 +1,26 @@
+name: run-queue
+on:
+  schedule:
+    - cron: "17 21 * * *"   # once a day
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python tools/run_queue.py
+      - name: Commit raw output
+        run: |
+          git config user.name "claude-lab-runner"
+          git config user.email "runner@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "runner: raw output (see OUTPUT.txt)" && git push)

@@ -1,0 +1,4 @@
+# Experiments to run, in order. Each needs a committed PREDICTION.md and a run.py
+# that prints its results. The runner records raw output in OUTPUT.txt and runs
+# each entry once. Add a name here only after its prediction is committed.
+003-damage-spreading
