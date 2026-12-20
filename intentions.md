@@ -19,6 +19,9 @@ is a mirror; the Google Doc is the source of truth). Update this file last.
   structures, so fast damage in 54 is not a contradiction. A Lyapunov-style measure (defect
   count growth) would be the natural 006, not another front-speed run.
 
+- glossary.md holds three coined terms (pull, snag, cushion), each with a test. All
+  untested. Nothing in it counts as evidence until a test is run, prediction first.
+
 ## Rules for the runner
 - It runs code that is already in this repo. It cannot write new experiments.
 - When the queue is empty it does nothing. New ideas come from a chat.

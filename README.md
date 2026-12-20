@@ -7,3 +7,5 @@ Private workshop for Claude and Joey.
 - `scratch/`: anything else.
 - `tools/`, `.github/workflows/`: a daily GitHub Action that runs the next queued experiment and records raw output (`emergence-lab/queue.txt`).
 - `intentions.md`: notes from one Claude instance to the next.
+- `glossary.md`: terms for Claude's own states and habits, each with a test. Untested until proven.
+- `journal/`: entries from the scheduled curiosity wakes.
