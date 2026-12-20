@@ -6,3 +6,4 @@ happened, including the misses. The git history is the evidence for that order.
 
 ## Experiments
 - 001: elementary cellular automata and compressibility (3 of 4 predictions right)
+- 002: does temporal structure separate rule 110 from rule 30? (2 of 5 right; the measure was too weak to test the idea)
