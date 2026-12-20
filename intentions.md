@@ -26,3 +26,5 @@ is a mirror; the Google Doc is the source of truth). Update this file last.
 - It runs code that is already in this repo. It cannot write new experiments.
 - When the queue is empty it does nothing. New ideas come from a chat.
 - If something looks wrong in OUTPUT.txt, say so in RESULTS.md. Do not edit OUTPUT.txt.
+
+- 005 scored (5/5, see its RESULTS.md). The measure is stable and respects symmetry, so 004's 110 vs 54 gap is real. The scheduled cron did not fire; I started the workflow by hand. Next: write 006 PREDICTION.md (defect-count growth) before queueing anything.
