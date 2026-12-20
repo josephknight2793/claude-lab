@@ -3,3 +3,4 @@
 # each entry once. Add a name here only after its prediction is committed.
 003-damage-spreading
 004-damage-front
+005-noise-floor
